@@ -1,0 +1,85 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #0a0a0a;
+  color: #f2f2f2;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.wrap {
+  max-width: 560px;
+  width: 100%;
+  text-align: center;
+}
+
+.logo {
+  width: 180px;
+  max-width: 60vw;
+  height: auto;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 2.4rem;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.tagline {
+  color: #39d353;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.about {
+  color: #bbb;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.motto {
+  color: #888;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  margin-bottom: 28px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  display: block;
+  padding: 14px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  transition: transform 0.1s ease, filter 0.1s ease;
+}
+
+.btn:hover { transform: translateY(-2px); filter: brightness(1.15); }
+
+.twitch   { background: #6441a5; }
+.youtube  { background: #c00; }
+.tiktok   { background: #111; border: 1px solid #444; }
+.instagram{ background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+.x        { background: #000; border: 1px solid #444; }
+.facebook { background: #1877f2; }
+
+footer {
+  margin-top: 32px;
+  color: #666;
+  font-size: 0.85rem;
+}
